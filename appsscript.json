@@ -1,0 +1,14 @@
+{
+  "timeZone": "Asia/Tokyo",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "dependencies": {
+    "libraries": [
+      {
+        "userSymbol": "common_main",
+        "libraryId": "1EjwvJpQp7RO02RUL0EwY0JnBEKpXORdZP6RZm8SutJqcHzQWdgnOSrIj",
+        "version": "6"
+      }
+    ]
+  }
+}
